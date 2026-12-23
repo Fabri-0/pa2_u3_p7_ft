@@ -11,7 +11,7 @@ import io.quarkus.runtime.QuarkusApplication;
 import io.quarkus.runtime.annotations.QuarkusMain;
 import jakarta.inject.Inject;
 
-// @QuarkusMain
+@QuarkusMain
 public class MainDocumentacion implements QuarkusApplication {
 
   @Inject
@@ -29,33 +29,9 @@ public class MainDocumentacion implements QuarkusApplication {
 
     System.out.println("Iniciando");
 
-    // insertar una persona sin pasaporte
-    Persona p1 = new Persona();
-    p1.setNombre("Fabricio Topon");
-    p1.setCedula("0987654321");
-
-    //personaService.guardar(p1);
-
-    // insertar una persona con pasaporte
-    Persona p2 = new Persona();
-    p2.setNombre("Marco Topon");
-    p2.setCedula("0987654321");
-
-    //this.personaService.guardar(p2); // comento pero tengo que generar un desencadenamiento en cascada
-
-    Pasaporte pasaporte = new Pasaporte();
-    pasaporte.setNumero("PA12349999");
-    pasaporte.setFechaEmision(LocalDate.now());
-    pasaporte.setPersona(p2);
-
-    //this.pasaporteService.guardar(pasaporte);
-
-    // Buscar una persona por id
-    Persona personaEnc = this.personaService.buscarPorId(2).orElse(null);
-    System.out.println("Persona encontrada: " + personaEnc);
-
     Pasaporte pasaporteEnc = this.pasaporteService.buscarPorId(3).orElse(null);
-    System.out.println("Pasaporte encontrado: " + pasaporteEnc);
+    System.out.println("Numero: " + pasaporteEnc.getNumero());
+    System.out.println("Fecha Emision: " + pasaporteEnc.getFechaEmision());
 
     return 0;
   }

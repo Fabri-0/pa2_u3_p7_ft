@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -29,7 +30,8 @@ public class Pasaporte {
   private LocalDate fechaEmision;
 
   // Relacion hacia la entidad Persona (Padre)
-  @OneToOne(cascade = { CascadeType.PERSIST, CascadeType.MERGE })
+  // @OneToOne(cascade = { CascadeType.PERSIST, CascadeType.MERGE }, fetch = FetchType.EAGER) // trae toda la informacion de la persona, aunque no se necesite
+  @OneToOne(cascade = { CascadeType.PERSIST, CascadeType.MERGE }, fetch = FetchType.LAZY) // carga perezosa o bajo demanda, solo trae la informacion de la persona cuando se la solicita en repository o service
   @JoinColumn(name = "pasa_id_persona")
   private Persona persona;
 
@@ -67,8 +69,7 @@ public class Pasaporte {
 
   @Override
   public String toString() {
-    return "Pasaporte [id=" + id + ", numero=" + numero + ", fechaEmision=" + fechaEmision + ", persona=" + persona
-        + "]";
+    return "Pasaporte [id=" + id + ", numero=" + numero + ", fechaEmision=" + fechaEmision + "]";
   }
 
 }
