@@ -1,9 +1,9 @@
-package ec.edu.uce.avanzada.infraestructure.persistence.repository;
+package ec.edu.uce.avanzada.documentacion.infraestructure.persistence.repository;
 
 import java.util.Optional;
 
-import ec.edu.uce.avanzada.domain.model.Persona;
-import ec.edu.uce.avanzada.domain.repository.PersonaRepository;
+import ec.edu.uce.avanzada.documentacion.domain.model.Persona;
+import ec.edu.uce.avanzada.documentacion.domain.repository.PersonaRepository;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;

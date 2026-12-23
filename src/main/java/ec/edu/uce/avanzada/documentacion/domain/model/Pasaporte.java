@@ -1,4 +1,4 @@
-package ec.edu.uce.avanzada.domain.model;
+package ec.edu.uce.avanzada.documentacion.domain.model;
 
 import java.time.LocalDate;
 

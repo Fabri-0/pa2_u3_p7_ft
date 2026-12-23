@@ -1,9 +1,9 @@
-package ec.edu.uce.avanzada.application;
+package ec.edu.uce.avanzada.documentacion.application;
 
 import java.util.Optional;
 
-import ec.edu.uce.avanzada.domain.model.Pasaporte;
-import ec.edu.uce.avanzada.domain.repository.PasaporteRepository;
+import ec.edu.uce.avanzada.documentacion.domain.model.Pasaporte;
+import ec.edu.uce.avanzada.documentacion.domain.repository.PasaporteRepository;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;

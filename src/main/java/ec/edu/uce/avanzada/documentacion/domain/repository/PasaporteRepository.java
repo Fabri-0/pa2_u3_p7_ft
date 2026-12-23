@@ -1,8 +1,8 @@
-package ec.edu.uce.avanzada.domain.repository;
+package ec.edu.uce.avanzada.documentacion.domain.repository;
 
 import java.util.Optional;
 
-import ec.edu.uce.avanzada.domain.model.Pasaporte;
+import ec.edu.uce.avanzada.documentacion.domain.model.Pasaporte;
 
 public interface PasaporteRepository {
 
